@@ -1,0 +1,16 @@
+# dependências e configuração local
+node_modules/
+.env
+.env.*
+!.env.example
+
+# dados e registros do bot em execução
+data/
+*.log
+
+# notas internas de desenvolvimento
+CLAUDE.md
+PLAN.md
+
+# sobras
+palpites-bot/

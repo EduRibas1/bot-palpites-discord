@@ -1,0 +1,20 @@
+{
+  "name": "palpites-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord dos Palpites da Live - Lobby dos Carecas",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "registrar": "node src/register.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
